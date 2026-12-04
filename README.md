@@ -1,21 +1,12 @@
 # Customer Churn Analytics & Decision Support Dashboard
 
-**ChurnLens** is an end-to-end customer churn analytics and machine learning dashboard built with **Python, Scikit-learn, Plotly, and Streamlit**.
+**ChurnLens** helps a subscription business decide which customers to flag for retention outreach. It uses tuned logistic regression on the public Telco Customer Churn dataset and presents results in a Streamlit dashboard.
 
-It transforms customer-level data into churn probabilities, risk segments, model diagnostics, potential retention actions, and an interactive scenario-based ROI analysis.
+**[Open the ChurnLens demo](https://customer-churn-analytics-dashboard-3hgptklf7u78l7kqtcdktt.streamlit.app/)**
 
-> **Project type:** Machine Learning + Business Analytics + Decision Support
-> **Dataset:** Public Telco Customer Churn dataset
-> **Model:** Tuned Logistic Regression
-> **Deployment:** Streamlit Community Cloud
+**Try it:** In **Model performance**, compare the precision and recall trade-off across thresholds. Lowering the threshold flags more customers, including more false alarms. At the dashboard’s **0.40** threshold, the model recorded **86% recall and 47% precision** on the hold-out set.
 
----
-
-## 🚀 Live Demo
-
-**[Open ChurnLens →](https://customer-churn-analytics-dashboard-3hgptklf7u78l7kqtcdktt.streamlit.app/)**
-
-**[GitHub Repository →](https://github.com/vedant5964sharma-jpg/customer-churn-analytics-dashboard)**
+![ChurnLens dashboard showing customer churn risk and model results](https://github.com/user-attachments/assets/9ae5aef2-57c5-48c5-a4a7-24af66a31e1d)
 
 ---
 
